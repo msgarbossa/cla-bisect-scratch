@@ -1,7 +1,7 @@
 name: CLA
 on:
-  pull_request_target:
-    types: [opened, reopened, synchronize]
+  pull_request:
+  push:
 jobs:
   cla:
     runs-on: ubuntu-latest
